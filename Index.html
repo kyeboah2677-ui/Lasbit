@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153d32">
+  <meta name="description" content="Last Bit monthly data and call airtime membership in Ghana">
+  <title>Last Bit — Ghana Membership</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#" aria-label="Last Bit home">
+      <span class="brand-mark">LB</span>
+      <strong>Last Bit</strong>
+    </a>
+    <a class="header-link" href="#join">Join now</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A little backup goes a long way</p>
+        <h1>Stay connected.<br><span>Feel backed up.</span></h1>
+        <p>A simple monthly membership for data or call airtime, made for life in Ghana.</p>
+        <a class="button button-lime" href="#plans">Explore plans</a>
+        <small>No account needed to browse.</small>
+      </div>
+
+      <aside class="price-card" aria-label="Monthly membership price">
+        <p class="label">Monthly total</p>
+        <p class="price"><small>GH₵</small>6<span>.00</span></p>
+        <hr>
+        <div class="price-row">
+          <span>Club &amp; backup membership</span>
+          <strong>GH₵4.00</strong>
+        </div>
+        <div class="price-row">
+          <span>Benefit allocation</span>
+          <strong>GH₵2.00</strong>
+        </div>
+      </aside>
+    </section>
+
+    <section class="network-strip" aria-label="Supported networks">
+      <span>Supported networks</span>
+      <strong>MTN</strong>
+      <strong>Telecel</strong>
+      <strong>AT</strong>
+    </section>
+
+    <section class="section" id="plans">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Choose what fits</p>
+          <h2>Two tracks. One monthly price.</h2>
+        </div>
+        <p>Both plans cost GH₵6.00 per month in total.</p>
+      </div>
+
+      <div class="plan-grid">
+        <article class="plan-card">
+          <span class="plan-icon">↗</span>
+          <p class="plan-type">Plan A · Smartphone / data track</p>
+          <h3>Monthly Data</h3>
+          <p class="plan-benefit">1 GB <small>per month</small></p>
+          <p>A monthly data benefit for the recipient phone number.</p>
+          <a class="text-link" href="#join" data-plan="data">Choose data →</a>
+        </article>
+
+        <article class="plan-card">
+          <span class="plan-icon">⌁</span>
+          <p class="plan-type">Plan B · Keypad / call track</p>
+          <h3>Call Airtime</h3>
+          <p class="plan-benefit">GH₵2 <small>per month</small></p>
+          <p>A monthly call-airtime benefit for the recipient phone number.</p>
+          <a class="text-link" href="#join" data-plan="airtime">Choose airtime →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="terms-section">
+      <div class="section terms-grid">
+        <article>
+          <span class="term-icon">!</span>
+          <h3>Emergency terms</h3>
+          <p>Last Bit is a connectivity benefit, not an emergency service. Delivery depends on confirmed payment, network availability, and provider processing.</p>
+        </article>
+
+        <article>
+          <span class="term-icon">♡</span>
+          <h3>Supportive terms</h3>
+          <p>Failed monthly payments pause the cycle without penalty fees. You can retry easily once the payment method is funded.</p>
+        </article>
+
+        <article>
+          <span class="term-icon">Ⅱ</span>
+          <h3>Low-balance pause</h3>
+          <p>An unpaid cycle becomes <code>paused_unpaid</code>. No data or airtime is delivered and recurring billing never exceeds GH₵6.00.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section join-section" id="join">
+      <div class="join-intro">
+        <p class="eyebrow">Ready when you are</p>
+        <h2>Set up your<br>Last Bit membership.</h2>
+        <p>The membership becomes active only after the backend confirms initial payment and recurring authorization.</p>
+        <div class="secure-note">Payment details are handled securely by the payment provider.</div>
+      </div>
+
+      <form id="join-form" novalidate>
+        <div class="form-heading">
+          <h3>Your details</h3>
+          <small>All fields required</small>
+        </div>
+
+        <label for="fullName">Full name</label>
+        <input id="fullName" name="fullName" type="text" autocomplete="name"
+               placeholder="Example: Ama Mensah" minlength="2" maxlength="100" required>
+
+        <label for="phone">Recipient phone number</label>
+        <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"
+               placeholder="Example: 024 000 0000" maxlength="20" required>
+
+        <label for="network">Mobile network</label>
+        <select id="network" name="network" required>
+          <option value="" selected disabled>Select a network</option>
+          <option value="MTN">MTN</option>
+          <option value="Telecel">Telecel</option>
+          <option value="AT">AT</option>
+        </select>
+
+        <fieldset>
+          <legend>Monthly benefit</legend>
+          <label class="radio-card">
+            <input type="radio" name="plan" value="data" required>
+            <span>
+              <strong>Plan A — 1 GB data</strong>
+              <small>Smartphone / data track</small>
+            </span>
+          </label>
+
+          <label class="radio-card">
+            <input type="radio" name="plan" value="airtime" required>
+            <span>
+              <strong>Plan B — GH₵2 call airtime</strong>
+              <small>Keypad / call track</small>
+            </span>
+          </label>
+        </fieldset>
+
+        <label class="terms-check">
+          <input type="checkbox" name="termsAccepted" required>
+          <span>
+            I accept the Last Bit Member Contract Terms, including recurring billing
+            strictly at GH₵6.00 per month when supported, and the low-balance pause rules.
+          </span>
+        </label>
+
+        <button class="button button-green submit-button" type="submit">
+          Continue to secure checkout →
+        </button>
+
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        <small class="form-footnote">
+          Checkout does not activate a membership or deliver a benefit.
+        </small>
+      </form>
+    </section>
+
+    <section class="section contract" id="member-terms">
+      <p class="eyebrow">The important details</p>
+      <h2>Member contract summary</h2>
+      <p><strong>Monthly amount:</strong> GH₵6.00, consisting of GH₵4.00 club and backup membership plus GH₵2.00 benefit allocation.</p>
+      <p><strong>Recurring authorization:</strong> Billing may only occur at the agreed GH₵6.00 monthly amount.</p>
+      <p><strong>Payment and delivery:</strong> No active membership or benefit is created until the backend verifies payment and authorization.</p>
+      <p><strong>Failed cycles:</strong> Failed or unapproved charges are paused, with no penalty fee and no benefit delivery.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <a class="brand" href="#">
+        <span class="brand-mark">LB</span>
+        <strong>Last Bit</strong>
+      </a>
+      <p>A little backup goes a long way.</p>
+    </div>
+
+    <div class="support">
+      <p><span>Phone / WhatsApp</span><strong>[YOUR SUPPORT PHONE/WHATSAPP]</strong></p>
+      <p><span>Email</span><strong>[YOUR SUPPORT EMAIL]</strong></p>
+    </div>
+  </footer>
+</body>
+  </html>
